@@ -33,8 +33,8 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
 export const RESUME_PATH = '/resume/Sathvik_BH_Resume.pdf';
 
 /**
- * Optional public contact email injected at build time via VITE_CONTACT_EMAIL
- * so private addresses are never hard-coded or fabricated.
+ * Public contact email. Uses VITE_CONTACT_EMAIL when injected at build time,
+ * falling back to the verified public email for automated builds.
  */
-export const PUBLIC_CONTACT_EMAIL: string | null =
-  import.meta.env.VITE_CONTACT_EMAIL?.trim() || null;
+export const PUBLIC_CONTACT_EMAIL =
+  import.meta.env.VITE_CONTACT_EMAIL?.trim() || 'sathvikbh2007@gmail.com';

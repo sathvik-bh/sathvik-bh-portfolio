@@ -93,7 +93,7 @@ export function FooterSection() {
           07 — Footer · Bengaluru &amp; Shivamogga, Karnataka
         </span>
         <span className="font-mono-tech text-[11px]">
-          Digital Craftsmanship · Static Delivery on Cloudflare Pages
+          Digital Craftsmanship · Deployed on Cloudflare Workers
         </span>
       </div>
     </footer>
