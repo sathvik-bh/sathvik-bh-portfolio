@@ -1,0 +1,16 @@
+node_modules/
+dist/
+debug.log
+*.tsbuildinfo
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+screenshots/**/*.webm
+screenshots/phase-1/
+screenshots/phase-2/
+screenshots/phase-3/
+screenshots/phase-4/*
+!screenshots/phase-4/01-desktop-hero.png
+!screenshots/phase-4/04-core-exploded.png
