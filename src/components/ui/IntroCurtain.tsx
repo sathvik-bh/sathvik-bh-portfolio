@@ -13,7 +13,7 @@ interface IntroCurtainProps {
 
 export function IntroCurtain({ reducedMotion, onFinish }: IntroCurtainProps) {
   const [dismissed, setDismissed] = useState<boolean>(
-    () => reducedMotion || hasSeenIntroThisSession()
+    () => typeof window === 'undefined' || reducedMotion || hasSeenIntroThisSession()
   );
   const [loadPct, setLoadPct] = useState<number>(45);
   const [loadLabel, setLoadLabel] = useState<string>('LOADING TYPOGRAPHY');

@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Uncomment and replace with your confirmed Cloudflare Pages or custom domain before indexing:
-# Sitemap: https://your-domain.pages.dev/sitemap.xml
+Sitemap: https://sathvik-bh-portfolio.heritagelens-bh.workers.dev/sitemap.xml
